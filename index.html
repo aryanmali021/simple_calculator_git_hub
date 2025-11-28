@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="calculator">
+            <input type="text" placeholder="0" id="inputBox" readonly>
+            
+            <div>
+                <button class="funcBtn" id="degBtn">RAD</button> 
+                <button class="funcBtn">sin</button>
+                <button class="funcBtn">cos</button>
+                <button class="funcBtn">tan</button>
+                <button class="funcBtn">x!</button>
+            </div>
+
+            <div>
+                <button class="operator">AC</button>
+                <button class="operator">DEL</button>
+                <button class="funcBtn">log</button>
+                <button class="funcBtn">ln</button>
+                <button class="funcBtn">1/x</button>
+            </div>
+
+            <div>
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button class="operator">/</button>
+                <button class="funcBtn">^</button>
+            </div>
+            
+            <div>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button class="operator">*</button>
+                <button class="funcBtn">√</button>
+            </div>
+
+            <div>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="operator">-</button>
+                <button class="funcBtn">π</button>
+            </div>
+            
+            <div>
+                <button class="funcBtn">(</button>
+                <button>0</button>
+                <button class="funcBtn">)</button>
+                <button class="operator">+</button>
+                <button class="equalBtn">=</button>
+            </div>
+        </div>
+
+        <div class="history-panel">
+            <h3>History</h3>
+            <div id="historyList">
+                </div>
+            <button id="clearHistory">Clear History</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
